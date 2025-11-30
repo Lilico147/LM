@@ -12,15 +12,20 @@ As funções das teclas de a à f são:
  a) Acumulador de pilha – quando um número é digitado e a tecla a é precionada, o número é 
 empilhado (considere uma pilha de no máximo 10 elementos). Obs: esta pilha é apenas um 
 array, não é a pilha do programa.
+
  b) Média aritmética dos elementos armazenados na pilha - perceba que esta média pode ser um 
 número não inteiro, nesse caso, mostre um arredondamento do número com um digito a 
 esquerda e outro a direita do ponto, no display.
+
  c) Desvio padrão dos elementos armazenados na pilha - perceba que esta média pode ser um 
 número não inteiro, nesse caso, mostre um arredondamento do número com um digito a 
 esquerda e outro a direita do ponto, no display.
+
  d) Sequência de Van Eck – Dado um inteiro n não negativo, no display, precionar a tecla c resulta 
 no calculo do n-ésimo termo da sequência de Van Eck (deve ser calculado recursivamente).
+
  e) Sequência de Fibbonacci – Dado um inteiro n não negativo, no display, precionar a tecla c 
 resulta no calculo do n-ésimo termo da sequência de Fibbonacci (deve ser calculado 
 recursivamente).
+
  f) Clear – desempilha todos os elementos da pilha, zera o display, etc.
